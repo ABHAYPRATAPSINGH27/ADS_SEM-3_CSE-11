@@ -13,12 +13,12 @@ class Tree
         Node(type d)
         {
             this->data = d;
-            this->left = this->right = nullptr;
+            this->left = this->right = NULL;
         }
     };
 
 public:
-    Node *Root = nullptr;
+    Node *Root = NULL;
     Tree()
     {
         Node *f = new Node('F');
@@ -49,12 +49,12 @@ public:
     // Function to count leaf nodes
     int leafNodeCount(Node *ptr)
     {
-        if (ptr == nullptr)
+        if (ptr == NULL)
         {
             return 0;
         }
 
-        if (ptr->left == nullptr && ptr->right == nullptr)
+        if (ptr->left == NULL && ptr->right == NULL)
         {
             return 1;
         }
@@ -67,7 +67,7 @@ int main()
 {
     Tree<char> obj;
     int totalNodes = obj.leafNodeCount(obj.Root);
-    if (obj.Root == nullptr)
+    if (obj.Root == NULL)
     {
         cout << "Tree is empty!!";
     }
