@@ -65,5 +65,6 @@ int main()
 
     heap.display();
 
+    return 0;
 }
 // max heap insertion
