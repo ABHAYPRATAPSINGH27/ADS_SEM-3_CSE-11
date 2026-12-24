@@ -68,4 +68,5 @@ int main()
     cout << "\nMin Heap after inserting new element:" << endl;
     display();
 
+    return 0;
 }
